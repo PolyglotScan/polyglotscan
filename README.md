@@ -81,7 +81,7 @@ Feature **parity with the official UI** (ADF duplex jobs, film ICE, Text Enhance
 Need [DMD](https://dlang.org/download.html) or LDC, and [DUB](https://code.dlang.org/).
 
 ```powershell
-cd $env:code\github.com\PolyglotScan\polyglotscan
+cd $env:CODE_ROOT\github.com\PolyglotScan\polyglotscan
 dub run
 ```
 

@@ -5,6 +5,10 @@ This project follows https://semver.org/spec/v2.0.0.html[Semantic Versioning].
 
 == Unreleased
 
+=== Changed
+
+* README build example uses `$env:CODE_ROOT` for the hive path.
+
 === Added
 
 * Desktop app with a full-window zoom/pan/loupe preview and live global + Sauvola thresholding (the ALDI-receipt path).
